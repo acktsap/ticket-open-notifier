@@ -13,7 +13,7 @@ commonsCsv = "1.14.1"
 
 ### test
 junit = "5.10.3"
-kotest = "6.2.6"
+kotest = "6.3.0"
 mockk = "1.14.11"
 fixtureMonkey = "1.0.29"
 
